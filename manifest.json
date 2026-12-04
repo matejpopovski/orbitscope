@@ -1,0 +1,9 @@
+{
+  "file": "active-2026-12-04.json",
+  "fetchedAt": "2026-12-04T14:54:56.168Z",
+  "objects": 16928,
+  "bytes": 2291461,
+  "sha256": "b0f7f920a66bf1a9abb527faa506a6ac21de24d599354f3933709b5ad40e867e",
+  "source": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=json",
+  "attribution": "Orbital data: CelesTrak (celestrak.org), derived from general perturbations element sets published by the US Space Force 18th Space Defense Squadron via Space-Track.org. Basic SSA data redistributed under the USSPACECOM blanket approval, which is conditional on citation."
+}
